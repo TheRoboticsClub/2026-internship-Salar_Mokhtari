@@ -1,0 +1,43 @@
+# Single source of truth for the scene. After editing, run:
+#   python scripts/build_environment.py && python scripts/validate.py
+#
+# World frame: x forward (robot -> table), y to the robot's left, z up.
+# Origin: floor level, midway between the robot's feet. Units: m, kg, s, rad.
+
+physics:
+  timestep: 0.002
+  gravity: [0, 0, -9.81]
+  integrator: implicitfast
+  cone: elliptic        # better grip behaviour than the default pyramidal cone
+  impratio: 10          # stiffer friction, less slip in future grasps
+
+robot:
+  model: ../assets/g1/g1_with_hands.xml     # relative to environments/
+  base_position: [0, 0, 0.792]              # pelvis height with the feet on the floor
+  # Home posture. Joints not listed are 0. Legs straight, arms at the sides.
+  home_joints:
+    left_shoulder_pitch_joint: 0.2
+    left_shoulder_roll_joint: 0.2
+    left_elbow_joint: 1.28
+    left_hand_thumb_1_joint: 0.6
+    right_shoulder_pitch_joint: 0.2
+    right_shoulder_roll_joint: -0.2
+    right_elbow_joint: 1.28
+    right_hand_thumb_1_joint: -0.6
+
+table:                  # fixed to the floor (no joints)
+  center: [0.43, 0.0]   # x, y of the tabletop centre; front edge at x = 0.18
+  size: [0.50, 1.20]    # depth (x), width (y)
+  height: 0.75          # top surface above the floor
+  top_thickness: 0.04
+  leg_width: 0.06
+  friction: [0.8, 0.005, 0.0001]
+
+object:                 # free body: flanged pipe section (hollow aluminium)
+  position: [0.38, -0.05]   # x, y; z is computed so that it stands on the table
+  height: 0.21              # total, including both flanges
+  barrel_diameter: 0.060    # the part the hand grips
+  flange_diameter: 0.090
+  flange_thickness: 0.010
+  mass: 0.50                # matches 3 mm aluminium walls at this size
+  friction: [1.0, 0.005, 0.0001]
