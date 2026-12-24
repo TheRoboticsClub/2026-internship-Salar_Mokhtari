@@ -11,8 +11,8 @@
 
   <asset>
     <material name="painted" rgba="0.95 0.45 0.05 1" specular="0.4" shininess="0.5"/>
-    <material name="machined" rgba="0.62 0.64 0.67 1" specular="0.9" shininess="0.8"/>
-    <material name="marking" rgba="0.08 0.08 0.09 1" specular="0.1" shininess="0.1"/>
+    <material name="weld" rgba="0.45 0.43 0.42 1" specular="0.6" shininess="0.4"/>
+    <material name="sealing_face" rgba="0.80 0.82 0.85 1" specular="0.9" shininess="0.9"/>
   </asset>
 
   <worldbody>
@@ -24,6 +24,15 @@
       <geom class="object_visual" size="0.0304 0.004" pos="0 0 -0.0475" material="marking"/>
       <geom class="object_visual" size="0.0304 0.004" pos="0 0 0.0475" material="marking"/>
       <geom class="object_visual" size="0.027 0.0002" pos="0 0 0.105" material="marking"/>
+      <geom class="object_visual" size="0.033 0.00075" pos="0 0 -0.09425" material="weld"/>
+      <geom class="object_visual" size="0.0315 0.0015" pos="0 0 -0.0935" material="weld"/>
+      <geom class="object_visual" size="0.033 0.00075" pos="0 0 0.09425" material="weld"/>
+      <geom class="object_visual" size="0.0315 0.0015" pos="0 0 0.0935" material="weld"/>
+      <geom class="object_visual" size="0.0336 0.0001" pos="0 0 0.105" material="sealing_face"/>
+      <geom class="object_visual" type="box" size="0.001 0.015 0.012" pos="0.0245746 -0.0172073 0" euler="0 0 -0.610865" material="label"/>
+      <geom class="object_visual" type="box" size="0.0012 0.011 0.0012" pos="0.0247384 -0.017322 0.006" euler="0 0 -0.610865" material="marking"/>
+      <geom class="object_visual" type="box" size="0.0012 0.011 0.0012" pos="0.0247384 -0.017322 0.001" euler="0 0 -0.610865" material="marking"/>
+      <geom class="object_visual" type="box" size="0.0012 0.007 0.0012" pos="0.0247384 -0.017322 -0.004" euler="0 0 -0.610865" material="marking"/>
       <geom class="object_visual" size="0.00345 0.0002" pos="0.0375 0 -0.095" material="marking"/>
       <geom class="object_visual" size="0.00345 0.0002" pos="0.01875 0.032476 -0.095" material="marking"/>
       <geom class="object_visual" size="0.00345 0.0002" pos="-0.01875 0.032476 -0.095" material="marking"/>

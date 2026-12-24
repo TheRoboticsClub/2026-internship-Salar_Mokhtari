@@ -18,6 +18,11 @@
     <texture type="skybox" builtin="gradient" rgb1="0.80 0.84 0.88" rgb2="0.35 0.40 0.46" width="512" height="3072"/>
     <texture name="concrete" type="2d" file="concrete.png"/>
     <material name="concrete" texture="concrete" texuniform="true" texrepeat="0.5 0.5" reflectance="0"/>
+
+    <!-- Shared by the included files -->
+    <material name="machined" rgba="0.62 0.64 0.67 1" specular="0.9" shininess="0.8"/>
+    <material name="marking" rgba="0.08 0.08 0.09 1" specular="0.1" shininess="0.1"/>
+    <material name="label" rgba="0.93 0.93 0.90 1" specular="0.2" shininess="0.2"/>
   </asset>
 
   <worldbody>
@@ -36,6 +41,7 @@
 
   <include file="table.xml"/>
   <include file="object.xml"/>
+  <include file="surroundings.xml"/>
 
   <keyframe>
     <key name="home"

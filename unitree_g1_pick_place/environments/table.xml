@@ -44,6 +44,57 @@
       <geom name="table_handle_1" class="table_visual" size="0.006 0.07 0.006" pos="-0.214 0.37 0.5" material="handle"/>
       <geom name="table_drawer_2" class="table_visual" size="0.004 0.14 0.054" pos="-0.204 0.37 0.36" material="drawer"/>
       <geom name="table_handle_2" class="table_visual" size="0.006 0.07 0.006" pos="-0.214 0.37 0.38" material="handle"/>
+      <geom name="table_label" class="table_visual" size="0.001 0.035 0.0125" pos="-0.209 0.37 0.575" material="label"/>
+      <geom name="table_edge_left" class="table_visual" size="0.25 0.002 0.02" pos="0 0.602 0.73" material="handle"/>
+      <geom name="table_edge_right" class="table_visual" size="0.25 0.002 0.02" pos="0 -0.602 0.73" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.23 -0.55 0.698 -0.232 -0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.23 -0.55 0.698 -0.237 -0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.2 -0.58 0.698 -0.2 -0.582 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.2 -0.58 0.698 -0.2 -0.587 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.23 -0.55 0.672 -0.232 -0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.23 -0.55 0.672 -0.237 -0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.2 -0.58 0.672 -0.2 -0.582 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.2 -0.58 0.672 -0.2 -0.587 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.2375 -0.55 0.008 -0.2375 -0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.2375 -0.55 0.008 -0.2375 -0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.1625 -0.55 0.008 -0.1625 -0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.1625 -0.55 0.008 -0.1625 -0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.23 0.55 0.698 -0.232 0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.23 0.55 0.698 -0.237 0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.2 0.58 0.698 -0.2 0.582 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.2 0.58 0.698 -0.2 0.587 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.23 0.55 0.672 -0.232 0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.23 0.55 0.672 -0.237 0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.2 0.58 0.672 -0.2 0.582 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.2 0.58 0.672 -0.2 0.587 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.2375 0.55 0.008 -0.2375 0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.2375 0.55 0.008 -0.2375 0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="-0.1625 0.55 0.008 -0.1625 0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="-0.1625 0.55 0.008 -0.1625 0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.23 -0.55 0.698 0.232 -0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.23 -0.55 0.698 0.237 -0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.2 -0.58 0.698 0.2 -0.582 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.2 -0.58 0.698 0.2 -0.587 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.23 -0.55 0.672 0.232 -0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.23 -0.55 0.672 0.237 -0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.2 -0.58 0.672 0.2 -0.582 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.2 -0.58 0.672 0.2 -0.587 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.1625 -0.55 0.008 0.1625 -0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.1625 -0.55 0.008 0.1625 -0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.2375 -0.55 0.008 0.2375 -0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.2375 -0.55 0.008 0.2375 -0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.23 0.55 0.698 0.232 0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.23 0.55 0.698 0.237 0.55 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.2 0.58 0.698 0.2 0.582 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.2 0.58 0.698 0.2 0.587 0.698" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.23 0.55 0.672 0.232 0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.23 0.55 0.672 0.237 0.55 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.2 0.58 0.672 0.2 0.582 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.2 0.58 0.672 0.2 0.587 0.672" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.1625 0.55 0.008 0.1625 0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.1625 0.55 0.008 0.1625 0.55 0.015" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.009" fromto="0.2375 0.55 0.008 0.2375 0.55 0.01" material="handle"/>
+      <geom class="table_visual" type="cylinder" size="0.006" fromto="0.2375 0.55 0.008 0.2375 0.55 0.015" material="handle"/>
     </body>
   </worldbody>
 </mujoco>

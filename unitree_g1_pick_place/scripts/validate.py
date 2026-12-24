@@ -63,7 +63,8 @@ check("All 14 finger joints exist and are actuated",
 
 # --- Initial state
 pairs = contacts()
-bad = {p for p in pairs if p in (frozenset({"robot"}), frozenset({"robot", "table"}), frozenset({"robot", "object"}))}
+bad = {p for p in pairs if "robot" in p and p != frozenset({"robot", "world"})}
+bad |= {p for p in pairs if "object" in p and p != frozenset({"object", "table"})}
 check("No unintended initial collisions", not bad, str([sorted(p) for p in bad]) if bad else "")
 
 # --- 10 s of undisturbed physics
@@ -143,6 +144,8 @@ for _ in range(300):
     dq = A.T @ np.linalg.solve(A @ A.T + 1e-3 * np.eye(3), target - palm)
     data.qpos[qadr] = np.clip(data.qpos[qadr] + dq, limits[:, 0], limits[:, 1])
 error = np.linalg.norm(target - palm)
+mujoco.mj_forward(model, data)
+check("Bench items do not block that reach", frozenset({"robot", "bench_items"}) not in contacts())
 check("Object is within right-arm reach", error < 0.005, f"position-only IK error {error * 1000:.1f} mm")
 
 print(f"\n{failures} check(s) failed" if failures else "\nAll checks passed")

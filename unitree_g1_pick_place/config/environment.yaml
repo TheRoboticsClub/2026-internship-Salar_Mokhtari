@@ -41,3 +41,9 @@ object:                 # free body: flanged pipe section (hollow aluminium)
   flange_thickness: 0.010
   mass: 0.50                # matches 3 mm aluminium walls at this size
   friction: [1.0, 0.005, 0.0001]
+
+surroundings:           # fixed factory cell: floor tape, fence, rack, vise, parts bin, tools
+  enabled: true         # false removes all of it, e.g. for faster training runs
+  cell_x: [-1.2, 1.6]   # floor marking limits; the fence is behind the robot and on its left
+  cell_y: [-1.5, 1.5]
+  fence_height: 1.5
